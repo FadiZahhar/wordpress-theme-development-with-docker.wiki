@@ -1,0 +1,1 @@
+Sidebar dedicated for Webpack
